@@ -1,0 +1,1 @@
+# CodigoQR_BusTalk.Info
